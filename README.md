@@ -1,7 +1,9 @@
 <!-- ═══════════════════════════ CABECERA ═══════════════════════════ -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0b3d5c,100:00C0E7&height=210&section=header&text=Jared%20Alonso%20Arroyo%20Alarc%C3%B3n&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Ingeniero%20de%20Software%20%C2%B7%20Full%20Stack%20%C2%B7%20Inteligencia%20Artificial&descSize=18&descAlignY=57&descColor=d0f4ff" alt="Jared Alonso Arroyo Alarcón" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/banner-light.svg">
+  <img alt="Jared Alonso Arroyo Alarcón — Software Engineer, Full Stack e Inteligencia Artificial" src="./profile/banner-dark.svg" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://github.com/jaredaalarcon-dev">
@@ -60,20 +62,39 @@ Me gusta transformar necesidades reales en software moderno, funcional y escalab
 
 ## 🚀 Proyectos destacados
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jaredaalarcon-dev/bootcamp-platform"><img src="./profile/proyecto-bootcamp.jpg" alt="SIJB Bootcamp" width="100%"></a>
+
+### 🎓 SIJB Bootcamp
+Plataforma educativa Full Stack para **Soluciones Integrales JB S.A.C.**: cursos en video, progreso del alumno, **certificados verificables con código**, aprobación de alumnos, blog, asistente propio con IA y Libro de Reclamaciones virtual.
+
+`Next.js` `NestJS` `TypeScript` `Supabase` `PostgreSQL` `JWT`
+
+[**🌐 Demo en vivo**](https://sijb-bootcamp.vercel.app) · [**📂 Código**](https://github.com/jaredaalarcon-dev/bootcamp-platform)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jaredaalarcon-dev/PAGINA-WEB-SOLUCIONES-INTEGRALES"><img src="./profile/proyecto-web.jpg" alt="Soluciones Integrales JB — Web corporativa" width="100%"></a>
+
+### 🌐 Web corporativa SIJB
+Sitio institucional con 17 páginas de servicios, catálogo de productos con MySQL y un **asistente virtual con IA local (Ollama)**. Proyecto en equipo durante mis prácticas.
+
+`React` `TypeScript` `Vite` `Express` `MySQL` `Ollama`
+
+[**🌐 Sitio**](https://solucionesintegralesjb.com/) · [**📂 Código**](https://github.com/jaredaalarcon-dev/PAGINA-WEB-SOLUCIONES-INTEGRALES)
+
+</td>
+</tr>
+</table>
+
 <p align="center">
   <a href="https://github.com/jaredaalarcon-dev/bootcamp-platform"><img src="./profile/pin-bootcamp.svg" alt="Bootcamp Platform" /></a>
-  <a href="https://github.com/jaredaalarcon-dev/PROYECTO-SOLUCIONES-INTEGRALES"><img src="./profile/pin-soluciones.svg" alt="Soluciones Integrales JB" /></a>
+  <a href="https://github.com/jaredaalarcon-dev/PAGINA-WEB-SOLUCIONES-INTEGRALES"><img src="./profile/pin-soluciones.svg" alt="Web corporativa Soluciones Integrales JB" /></a>
 </p>
-
-### 🎓 Plataforma de cursos — Soluciones Integrales JB
-Plataforma educativa Full Stack para la empresa **Soluciones Integrales JB S.A.C.**: cursos con módulos y lecciones en video, progreso del alumno, **certificados con ID verificable**, recursos descargables, blog conectado a las redes de la empresa, panel de administración y modo claro/oscuro.
-
-`Next.js` `NestJS` `TypeScript` `Supabase` `PostgreSQL` `TypeORM` `Tailwind CSS` `JWT`
-
-### 🌐 Soluciones Integrales JB — Web corporativa
-Plataforma web corporativa con frontend, backend, base de datos y un **asistente virtual con IA**.
-
-`React` `TypeScript` `Vite` `Node.js` `Express` `MySQL` `Ollama` `Vercel`
 
 ---
 
@@ -121,6 +142,13 @@ Plataforma web corporativa con frontend, backend, base de datos y un **asistente
 ## 🎯 Objetivo profesional
 
 Desarrollarme como **Ingeniero de Software**, combinando desarrollo Full Stack, arquitectura de software e Inteligencia Artificial para construir soluciones eficientes, con impacto y orientadas a problemas reales.
+
+## 📫 Contacto
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jared-alonso-arroyo-alarcon-b95993399/"><img src="https://img.shields.io/badge/LinkedIn-Escr%C3%ADbeme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://sijb-bootcamp.vercel.app"><img src="https://img.shields.io/badge/Proyecto-SIJB%20Bootcamp-00C0E7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
 
 ---
 
