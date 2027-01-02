@@ -21,7 +21,7 @@
 
 ## 👋 Hola, soy Jared
 
-Estudiante de **Ingeniería de Software con IA**, enfocado en el desarrollo de aplicaciones web **Full Stack** y en la integración de **Inteligencia Artificial**.  
+Egresado en **Ingeniería de Software con IA**, enfocado en el desarrollo de aplicaciones web **Full Stack** y en la integración de **Inteligencia Artificial**.  
 Me gusta transformar necesidades reales en software moderno, funcional y escalable.
 
 - 🎓 Estudiante de Ingeniería de Software con IA
